@@ -1,0 +1,39 @@
+{
+  "laowu_start": {
+    "subtitle": "wuyiba.sound.laowu_start",
+    "sounds": [
+      { "name": "wuyiba:laowu_start", "volume": 1.0 }
+    ]
+  },
+  "hiss": {
+    "subtitle": "wuyiba.sound.hiss",
+    "sounds": [
+      { "name": "wuyiba:hiss_maodie", "weight": 3, "volume": 1.0 },
+      { "name": "wuyiba:hiss_oneige", "weight": 2, "volume": 0.95 }
+    ]
+  },
+  "laowu_long": {
+    "subtitle": "wuyiba.sound.laowu_long",
+    "sounds": [
+      { "name": "wuyiba:laowu_long", "volume": 1.0 }
+    ]
+  },
+  "slam": {
+    "subtitle": "wuyiba.sound.slam",
+    "sounds": [
+      { "name": "wuyiba:slam", "volume": 1.05 }
+    ]
+  },
+  "win": {
+    "subtitle": "wuyiba.sound.win",
+    "sounds": [
+      { "name": "minecraft:entity.cat.purr", "type": "event", "pitch": 1.1 }
+    ]
+  },
+  "lose": {
+    "subtitle": "wuyiba.sound.lose",
+    "sounds": [
+      { "name": "wuyiba:lose_qiliang", "volume": 1.0 }
+    ]
+  }
+}
